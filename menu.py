@@ -1,0 +1,10 @@
+def show_menu():
+    print("\n" + "=" * 30)
+    print("   STONE  PAPER  SCISSORS")
+    print("=" * 30)
+    print("  1. Stone")
+    print("  2. Paper")
+    print("  3. Scissors")
+    print("  4. View History")
+    print("  5. Exit")
+    print("=" * 30)
